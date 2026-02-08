@@ -1,0 +1,459 @@
+{
+  "default_vat_percent": 21.0,
+  "contingency": {
+    "Include": true,
+    "Percent": 7.000000000000001
+  },
+  "discipline_order": [
+    "Earthworks / retaining",
+    "Structure",
+    "Envelope (facade + roof / waterproofing)",
+    "Architecture / interior finishes",
+    "Electrical + telecom + lighting",
+    "HVAC / ventilation / DHW",
+    "Plumbing + drainage",
+    "Fire protection",
+    "Lifts / vertical transportation",
+    "BMS / controls",
+    "External works / site",
+    "Other / miscellaneous"
+  ],
+  "defaults": {
+    "new_build": {
+      "A": {
+        "inputs": {
+          "City": "Madrid",
+          "Typology": "Offices",
+          "Use": "Tertiary",
+          "Quality": "Basic",
+          "Area_AG": 25000.0,
+          "Area_BG": 10000.0
+        },
+        "disciplines": [
+          {
+            "Discipline": "Earthworks / retaining",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Structure",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Envelope (facade + roof / waterproofing)",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Architecture / interior finishes",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Electrical + telecom + lighting",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "HVAC / ventilation / DHW",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Plumbing + drainage",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Fire protection",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Lifts / vertical transportation",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "BMS / controls",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "External works / site",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Other / miscellaneous",
+            "Include": true,
+            "Factor": 1.0
+          }
+        ]
+      },
+      "B": {
+        "inputs": {
+          "City": "Madrid",
+          "Typology": "Offices",
+          "Use": "Tertiary",
+          "Quality": "Standard",
+          "Area_AG": 25000.0,
+          "Area_BG": 10000.0
+        },
+        "disciplines": [
+          {
+            "Discipline": "Earthworks / retaining",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Structure",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Envelope (facade + roof / waterproofing)",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Architecture / interior finishes",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Electrical + telecom + lighting",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "HVAC / ventilation / DHW",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Plumbing + drainage",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Fire protection",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Lifts / vertical transportation",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "BMS / controls",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "External works / site",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Other / miscellaneous",
+            "Include": true,
+            "Factor": 1.0
+          }
+        ]
+      },
+      "C": {
+        "inputs": {
+          "City": "Madrid",
+          "Typology": "Offices",
+          "Use": "Tertiary",
+          "Quality": "Premium",
+          "Area_AG": 25000.0,
+          "Area_BG": 10000.0
+        },
+        "disciplines": [
+          {
+            "Discipline": "Earthworks / retaining",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Structure",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Envelope (facade + roof / waterproofing)",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Architecture / interior finishes",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Electrical + telecom + lighting",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "HVAC / ventilation / DHW",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Plumbing + drainage",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Fire protection",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Lifts / vertical transportation",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "BMS / controls",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "External works / site",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Other / miscellaneous",
+            "Include": true,
+            "Factor": 1.0
+          }
+        ]
+      }
+    },
+    "refurbishment": {
+      "A": {
+        "inputs": {
+          "City": "Madrid",
+          "Typology": "Offices",
+          "Use": "Tertiary",
+          "Quality": "Basic",
+          "Area_AG": 25000.0,
+          "Area_BG": 10000.0
+        },
+        "disciplines": [
+          {
+            "Discipline": "Earthworks / retaining",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Structure",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Envelope (facade + roof / waterproofing)",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Architecture / interior finishes",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Electrical + telecom + lighting",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "HVAC / ventilation / DHW",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Plumbing + drainage",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Fire protection",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Lifts / vertical transportation",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "BMS / controls",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "External works / site",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Other / miscellaneous",
+            "Include": true,
+            "Factor": 1.0
+          }
+        ]
+      },
+      "B": {
+        "inputs": {
+          "City": "Madrid",
+          "Typology": "Offices",
+          "Use": "Tertiary",
+          "Quality": "Standard",
+          "Area_AG": 25000.0,
+          "Area_BG": 10000.0
+        },
+        "disciplines": [
+          {
+            "Discipline": "Earthworks / retaining",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Structure",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Envelope (facade + roof / waterproofing)",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Architecture / interior finishes",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Electrical + telecom + lighting",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "HVAC / ventilation / DHW",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Plumbing + drainage",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Fire protection",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Lifts / vertical transportation",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "BMS / controls",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "External works / site",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Other / miscellaneous",
+            "Include": true,
+            "Factor": 1.0
+          }
+        ]
+      },
+      "C": {
+        "inputs": {
+          "City": "Madrid",
+          "Typology": "Offices",
+          "Use": "Tertiary",
+          "Quality": "Premium",
+          "Area_AG": 25000.0,
+          "Area_BG": 10000.0
+        },
+        "disciplines": [
+          {
+            "Discipline": "Earthworks / retaining",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Structure",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Envelope (facade + roof / waterproofing)",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Architecture / interior finishes",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Electrical + telecom + lighting",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "HVAC / ventilation / DHW",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Plumbing + drainage",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Fire protection",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Lifts / vertical transportation",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "BMS / controls",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "External works / site",
+            "Include": true,
+            "Factor": 1.0
+          },
+          {
+            "Discipline": "Other / miscellaneous",
+            "Include": true,
+            "Factor": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

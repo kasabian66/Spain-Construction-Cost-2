@@ -1,0 +1,37 @@
+Key,Typology,Use,Quality,Part,Earthworks / retaining,Structure,Envelope (facade + roof / waterproofing),Architecture / interior finishes,Electrical + telecom + lighting,HVAC / ventilation / DHW,Plumbing + drainage,Fire protection,Lifts / vertical transportation,BMS / controls,External works / site,Other / miscellaneous
+Offices|Tertiary|Basic|AG,Offices,Tertiary,Basic,AG,0,25.5,25.5,323.0,153.0,170.0,68.0,42.5,8.5,17.0,20,17.0
+Offices|Tertiary|Standard|AG,Offices,Tertiary,Standard,AG,0,33.0,33.0,418.0,198.0,220.0,88.0,55.0,11.0,22.0,30,22.0
+Offices|Tertiary|Premium|AG,Offices,Tertiary,Premium,AG,0,43.5,43.5,551.0,261.0,290.0,116.0,72.5,14.5,29.0,45,29.0
+Multi-family residential|Residential|Basic|AG,Multi-family residential,Residential,Basic,AG,0,35.0,35.0,245.0,105.0,70.0,105.0,21.0,7.0,7.0,15,70.0
+Multi-family residential|Residential|Standard|AG,Multi-family residential,Residential,Standard,AG,0,47.5,47.5,332.5,142.5,95.0,142.5,28.5,9.5,9.5,25,95.0
+Multi-family residential|Residential|Premium|AG,Multi-family residential,Residential,Premium,AG,0,62.5,62.5,437.5,187.5,125.0,187.5,37.5,12.5,12.5,35,125.0
+Logistics / Industrial|Logistics|Basic|AG,Logistics / Industrial,Logistics,Basic,AG,0,36.0,45.0,90.0,90.0,45.0,36.0,36.0,0.0,18.0,10,54.0
+Logistics / Industrial|Logistics|Standard|AG,Logistics / Industrial,Logistics,Standard,AG,0,48.0,60.0,120.0,120.0,60.0,48.0,48.0,0.0,24.0,15,72.0
+Logistics / Industrial|Logistics|Premium|AG,Logistics / Industrial,Logistics,Premium,AG,0,64.0,80.0,160.0,160.0,80.0,64.0,64.0,0.0,32.0,25,96.0
+Hotel|Hospitality|Basic|AG,Hotel,Hospitality,Basic,AG,0,45.0,45.0,315.0,126.0,144.0,108.0,36.0,9.0,9.0,20,63.0
+Hotel|Hospitality|Standard|AG,Hotel,Hospitality,Standard,AG,0,60.0,60.0,420.0,168.0,192.0,144.0,48.0,12.0,12.0,35,84.0
+Hotel|Hospitality|Premium|AG,Hotel,Hospitality,Premium,AG,0,80.0,80.0,560.0,224.0,256.0,192.0,64.0,16.0,16.0,55,112.0
+Retail / Commercial|Retail|Basic|AG,Retail / Commercial,Retail,Basic,AG,0,19.5,52.0,227.5,117.0,91.0,52.0,32.5,0.0,13.0,15,45.5
+Retail / Commercial|Retail|Standard|AG,Retail / Commercial,Retail,Standard,AG,0,27.0,72.0,315.0,162.0,126.0,72.0,45.0,0.0,18.0,25,63.0
+Retail / Commercial|Retail|Premium|AG,Retail / Commercial,Retail,Premium,AG,0,36.0,96.0,420.0,216.0,168.0,96.0,60.0,0.0,24.0,40,84.0
+Parking|Parking|Basic|AG,Parking,Parking,Basic,AG,0,87.5,35.0,87.5,52.5,7.0,7.0,35.0,0.0,3.5,5,35.0
+Parking|Parking|Standard|AG,Parking,Parking,Standard,AG,0,112.5,45.0,112.5,67.5,9.0,9.0,45.0,0.0,4.5,8,45.0
+Parking|Parking|Premium|AG,Parking,Parking,Premium,AG,0,150.0,60.0,150.0,90.0,12.0,12.0,60.0,0.0,6.0,12,60.0
+Offices|Tertiary|Basic|BG,Offices,Tertiary,Basic,BG,0,22.5,22.5,262.5,135.0,135.0,67.5,45.0,7.5,15.0,0,37.5
+Offices|Tertiary|Standard|BG,Offices,Tertiary,Standard,BG,0,29.7,29.7,346.5,178.2,178.2,89.1,59.4,9.9,19.8,0,49.5
+Offices|Tertiary|Premium|BG,Offices,Tertiary,Premium,BG,0,39.15,39.15,456.75,234.9,234.9,117.45,78.3,13.05,26.1,0,65.25
+Multi-family residential|Residential|Basic|BG,Multi-family residential,Residential,Basic,BG,0,31.5,31.5,189.0,94.5,63.0,88.2,25.2,6.3,6.3,0,94.5
+Multi-family residential|Residential|Standard|BG,Multi-family residential,Residential,Standard,BG,0,42.75,42.75,256.5,128.25,85.5,119.7,34.2,8.55,8.55,0,128.25
+Multi-family residential|Residential|Premium|BG,Multi-family residential,Residential,Premium,BG,0,56.25,56.25,337.5,168.75,112.5,157.5,45.0,11.25,11.25,0,168.75
+Logistics / Industrial|Logistics|Basic|BG,Logistics / Industrial,Logistics,Basic,BG,0,40.5,32.4,72.9,72.9,32.4,32.4,40.5,0.0,16.2,0,64.8
+Logistics / Industrial|Logistics|Standard|BG,Logistics / Industrial,Logistics,Standard,BG,0,54.0,43.2,97.2,97.2,43.2,43.2,54.0,0.0,21.6,0,86.4
+Logistics / Industrial|Logistics|Premium|BG,Logistics / Industrial,Logistics,Premium,BG,0,72.0,57.6,129.6,129.6,57.6,57.6,72.0,0.0,28.8,0,115.2
+Hotel|Hospitality|Basic|BG,Hotel,Hospitality,Basic,BG,0,48.6,32.4,243.0,113.4,113.4,97.2,40.5,8.1,8.1,0,105.3
+Hotel|Hospitality|Standard|BG,Hotel,Hospitality,Standard,BG,0,64.8,43.2,324.0,151.2,151.2,129.6,54.0,10.8,10.8,0,140.4
+Hotel|Hospitality|Premium|BG,Hotel,Hospitality,Premium,BG,0,86.4,57.6,432.0,201.6,201.6,172.8,72.0,14.4,14.4,0,187.2
+Retail / Commercial|Retail|Basic|BG,Retail / Commercial,Retail,Basic,BG,0,23.4,46.8,175.5,105.3,70.2,46.8,35.1,0.0,11.7,0,70.2
+Retail / Commercial|Retail|Standard|BG,Retail / Commercial,Retail,Standard,BG,0,32.4,64.8,243.0,145.8,97.2,64.8,48.6,0.0,16.2,0,97.2
+Retail / Commercial|Retail|Premium|BG,Retail / Commercial,Retail,Premium,BG,0,43.2,86.4,324.0,194.4,129.6,86.4,64.8,0.0,21.6,0,129.6
+Parking|Parking|Basic|BG,Parking,Parking,Basic,BG,0,88.2,31.5,69.3,44.1,6.3,6.3,37.8,0.0,3.15,0,28.35
+Parking|Parking|Standard|BG,Parking,Parking,Standard,BG,0,113.4,40.5,89.1,56.7,8.1,8.1,48.6,0.0,4.05,0,36.45
+Parking|Parking|Premium|BG,Parking,Parking,Premium,BG,0,151.2,54.0,118.8,75.6,10.8,10.8,64.8,0.0,5.4,0,48.6
